@@ -1,0 +1,31 @@
+1:"$Sreact.fragment"
+2:"/finsa-design/_next/static/chunks/3io1xj41yuzvl.js"
+3:I[69783,["$2"],"Header"]
+4:I[39756,["$2"],"default"]
+5:I[37457,["$2"],"default"]
+6:I[69783,["$2"],"Footer"]
+f:I[97367,["$2"],"OutletBoundary"]
+10:"$Sreact.suspense"
+13:"ViewportBoundary"
+14:I[97367,["$2"],"$13"]
+15:"MetadataBoundary"
+16:I[97367,["$2"],"$15"]
+17:I[27201,["$2"],"IconMark"]
+:HL["/finsa-design/_next/static/chunks/2kaw8ujpug1ka.css","style"]
+:HL["/finsa-design/images/hero.webp","image"]
+8:X
+b:X
+b:C
+e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","section",null,{"className":"wrap banner","children":[["$","img",null,{"src":"/finsa-design/images/hero.webp","alt":"فضای مفهومی"}],["$","div",null,{"children":[["$","a",null,{"href":"/finsa-design/services/","children":"خدمات پیشنهادی"}],["$","h1",null,{"children":"طراحی اتاق خواب"}]]}]]}],["$","section",null,{"className":"wrap intro","children":[["$","h2",null,{"children":"فرآیند پیشنهادی"}],["$","ol",null,{"children":[["$","li",null,{"children":"ثبت نیازها و برداشت ابعاد فضا"}],["$","li",null,{"children":"بررسی طرح و انتخاب نمونهٔ متریال"}],["$","li",null,{"children":"آماده‌سازی جزئیات طرح برای بررسی اجرایی"}]]}]]}],["$","section",null,{"className":"wrap actions","children":[["$","a",null,{"href":"/finsa-design/projects/","className":"outline","children":"گالری مفهومی"}],["$","a",null,{"href":"/finsa-design/contact/","className":"button","children":"مشاوره ↖"}]]}]],null,["$","$Lf",null,{"children":["$","$10",null,{"name":"Next.MetadataOutlet","children":"$@11"}]}]]}],"p":"$@12","v":null,"s":"$8"}}]]
+c:[["children",{"s":{"n":"id","t":"d","k":"8","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@d","v":"$b","s":"$8"},"c":"$Qe"}]]
+9:[["children",{"s":"services","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/finsa-design/_next/static/chunks/2kaw8ujpug1ka.css","precedence":"next"}],["$","script","script-0",{"src":"/finsa-design/_next/static/chunks/3io1xj41yuzvl.js","async":true}]],["$","html",null,{"lang":"fa","dir":"rtl","className":"QUM0wq_variable","children":["$","body",null,{"children":[["$","a",null,{"className":"skip","href":"#main","children":"رفتن به محتوا"}],["$","$L3",null,{}],["$","main",null,{"id":"main","children":["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}],"notFound":[["$","section",null,{"className":"wrap","children":[["$","p",null,{"className":"eyebrow","children":"۴۰۴"}],["$","h1",null,{"children":"این صفحه پیدا نشد"}],["$","a",null,{"href":"/finsa-design/","className":"button","children":"بازگشت به خانه ↖"}]]}],[]]}]}],["$","$L6",null,{}]]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L14",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$10",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"فینسا دیزاین | تجربهٔ معماری"}],["$","meta","1",{"name":"description","content":"دموی مفهومی معماری داخلی فینسا دیزاین"}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","meta","3",{"property":"og:title","content":"فینسا دیزاین | تجربهٔ معماری"}],["$","meta","4",{"property":"og:description","content":"دموی مفهومی معماری داخلی فینسا دیزاین"}],["$","meta","5",{"property":"og:image","content":"https://hamidrbi.github.io/finsa-design/images/v2-cover.webp"}],["$","meta","6",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","7",{"name":"twitter:title","content":"فینسا دیزاین | تجربهٔ معماری"}],["$","meta","8",{"name":"twitter:description","content":"دموی مفهومی معماری داخلی فینسا دیزاین"}],["$","meta","9",{"name":"twitter:image","content":"https://hamidrbi.github.io/finsa-design/images/v2-cover.webp"}],["$","link","10",{"rel":"icon","href":"/finsa-design/icon.svg?icon.3a6w642hs0uv3.svg","sizes":"any","type":"image/svg+xml"}],["$","$L17","11",{}]]}]}],null]}],null]}],"p":"$@18","v":null,"s":"$8"}},"u":"$@19","b":"tpsUVmPs7I6q1DOiQIoz9"}
+11:null
+8:300
+19:true
+8:C
+d:"$undefined"
+a:"$undefined"
+7:"$undefined"
+18:"$undefined"
+12:"$undefined"

@@ -1,0 +1,33 @@
+1:"$Sreact.fragment"
+2:"/finsa-design/_next/static/chunks/3io1xj41yuzvl.js"
+3:I[69783,["$2"],"Header"]
+4:I[39756,["$2"],"default"]
+5:I[37457,["$2"],"default"]
+6:I[69783,["$2"],"Footer"]
+f:"/finsa-design/_next/static/chunks/1rk9rv_hus5ck.js"
+10:I[71156,["$2","$f"],"Gallery"]
+11:I[97367,["$2"],"OutletBoundary"]
+12:"$Sreact.suspense"
+15:"ViewportBoundary"
+16:I[97367,["$2"],"$15"]
+17:"MetadataBoundary"
+18:I[97367,["$2"],"$17"]
+19:I[27201,["$2"],"IconMark"]
+:HL["/finsa-design/_next/static/chunks/2kaw8ujpug1ka.css","style"]
+:HL["/finsa-design/images/still.webp","image"]
+8:X
+b:X
+b:C
+e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","section",null,{"className":"wrap banner","children":[["$","img",null,{"src":"/finsa-design/images/still.webp","alt":"اتاق آرام"}],["$","div",null,{"children":[["$","a",null,{"href":"/finsa-design/projects/","children":"پروژه‌ها"}],["$","p",null,{"className":"eyebrow","children":["اتاق خواب"," · کانسپت اختصاصی"]}],["$","h1",null,{"children":"اتاق آرام"}]]}]]}],["$","section",null,{"className":"wrap intro","children":[["$","h2",null,{"children":"ایدهٔ طراحی"}],["$","p",null,{"children":"پارچه‌های طبیعی و نور غیرمستقیم، عمق و آرامش را به فضای استراحت می‌آورند."}]]}],["$","section",null,{"className":"wrap dark","children":[["$","h2",null,{"children":"گالری کانسپت"}],["$","$L10",null,{"ids":["still"]}]]}],false,["$","section",null,{"className":"wrap worklinks","children":[["$","h2",null,{"children":"کانسپت‌های دیگر"}],[["$","a","rest-1",{"href":"/finsa-design/projects/rest-1/","children":["اتاق کتان"," ↖"]}],["$","a","rest-2",{"href":"/finsa-design/projects/rest-2/","children":["اتاق منحنی"," ↖"]}],["$","a","rest-3",{"href":"/finsa-design/projects/rest-3/","children":["اتاق کودک آفتابی"," ↖"]}]],["$","a",null,{"href":"/finsa-design/contact/","children":"مشاوره ↖"}]]}]],[["$","script","script-0",{"src":"/finsa-design/_next/static/chunks/1rk9rv_hus5ck.js","async":true}]],["$","$L11",null,{"children":["$","$12",null,{"name":"Next.MetadataOutlet","children":"$@13"}]}]]}],"p":"$@14","v":null,"s":"$8"}}]]
+c:[["children",{"s":{"n":"id","t":"d","k":"still","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@d","v":"$b","s":"$8"},"c":"$Qe"}]]
+9:[["children",{"s":"projects","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/finsa-design/_next/static/chunks/2kaw8ujpug1ka.css","precedence":"next"}],["$","script","script-0",{"src":"/finsa-design/_next/static/chunks/3io1xj41yuzvl.js","async":true}]],["$","html",null,{"lang":"fa","dir":"rtl","className":"QUM0wq_variable","children":["$","body",null,{"children":[["$","a",null,{"className":"skip","href":"#main","children":"رفتن به محتوا"}],["$","$L3",null,{}],["$","main",null,{"id":"main","children":["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}],"notFound":[["$","section",null,{"className":"wrap","children":[["$","p",null,{"className":"eyebrow","children":"۴۰۴"}],["$","h1",null,{"children":"این صفحه پیدا نشد"}],["$","a",null,{"href":"/finsa-design/","className":"button","children":"بازگشت به خانه ↖"}]]}],[]]}]}],["$","$L6",null,{}]]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L16",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$12",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"فینسا دیزاین | تجربهٔ معماری"}],["$","meta","1",{"name":"description","content":"دموی مفهومی معماری داخلی فینسا دیزاین"}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","meta","3",{"property":"og:title","content":"فینسا دیزاین | تجربهٔ معماری"}],["$","meta","4",{"property":"og:description","content":"دموی مفهومی معماری داخلی فینسا دیزاین"}],["$","meta","5",{"property":"og:image","content":"https://hamidrbi.github.io/finsa-design/images/v2-cover.webp"}],["$","meta","6",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","7",{"name":"twitter:title","content":"فینسا دیزاین | تجربهٔ معماری"}],["$","meta","8",{"name":"twitter:description","content":"دموی مفهومی معماری داخلی فینسا دیزاین"}],["$","meta","9",{"name":"twitter:image","content":"https://hamidrbi.github.io/finsa-design/images/v2-cover.webp"}],["$","link","10",{"rel":"icon","href":"/finsa-design/icon.svg?icon.3a6w642hs0uv3.svg","sizes":"any","type":"image/svg+xml"}],["$","$L19","11",{}]]}]}],null]}],null]}],"p":"$@1a","v":null,"s":"$8"}},"u":"$@1b","b":"tpsUVmPs7I6q1DOiQIoz9"}
+13:null
+8:300
+1b:true
+8:C
+d:"$undefined"
+a:"$undefined"
+7:"$undefined"
+1a:"$undefined"
+14:"$undefined"

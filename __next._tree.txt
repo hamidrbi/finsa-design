@@ -1,0 +1,7 @@
+:HL["/finsa-design/_next/static/chunks/2kaw8ujpug1ka.css","style"]
+:HL["/finsa-design/_next/static/media/vazirmatn_arabic_wght_normal.p.0tzxgo2fuaf-x.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/finsa-design/_next/static/chunks/05x_d1m8ms8ce.css","style"]
+:HL["/finsa-design/images/v2-cover-mobile.webp","image",{"fetchPriority":"high","media":"(max-width: 650px)"}]
+:HL["/finsa-design/images/v2-cover.webp","image",{"fetchPriority":"high","media":"(min-width: 651px)"}]
+1:[["children",{"s":"__PAGE__","h":160}]]
+0:{"b":"tpsUVmPs7I6q1DOiQIoz9","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

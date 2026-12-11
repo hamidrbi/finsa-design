@@ -1,0 +1,29 @@
+1:"$Sreact.fragment"
+2:"/finsa-design/_next/static/chunks/3io1xj41yuzvl.js"
+3:"/finsa-design/_next/static/chunks/09_q3dbzb-0ry.js"
+4:"/finsa-design/_next/static/chunks/0wfi_7-1b7s4f.js"
+5:I[69783,["$2","$3","$4"],"Header"]
+6:I[39756,["$2"],"default"]
+7:I[37457,["$2"],"default"]
+8:I[69783,["$2","$3","$4"],"Footer"]
+d:I[97367,["$2"],"OutletBoundary"]
+e:"$Sreact.suspense"
+10:"ViewportBoundary"
+11:I[97367,["$2"],"$10"]
+13:"MetadataBoundary"
+14:I[97367,["$2"],"$13"]
+16:I[68027,["$2"],"default",1]
+:HL["/finsa-design/_next/static/chunks/2kaw8ujpug1ka.css","style"]
+:HL["/finsa-design/_next/static/media/vazirmatn_arabic_wght_normal.p.0tzxgo2fuaf-x.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+a:X
+b:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$Lc",[["$","script","script-0",{"src":"/finsa-design/_next/static/chunks/09_q3dbzb-0ry.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/finsa-design/_next/static/chunks/0wfi_7-1b7s4f.js","async":true,"nonce":"$undefined"}]],["$","$Ld",null,{"children":["$","$e",null,{"name":"Next.MetadataOutlet","children":"$@f"}]}]]}],"p":false,"v":null}}]]
+9:[["children",{"s":{"n":"slug","t":"d","k":"saved","s":["before-after","faq","journal","privacy","projects","services","tour"]},"h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$a"},"c":"$Qb"}]]
+0:{"P":null,"c":["","saved",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/finsa-design/_next/static/chunks/2kaw8ujpug1ka.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/finsa-design/_next/static/chunks/3io1xj41yuzvl.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"fa","dir":"rtl","className":"QUM0wq_variable","children":["$","body",null,{"children":[["$","a",null,{"className":"skip","href":"#main","children":"رفتن به محتوا"}],["$","$L5",null,{}],["$","main",null,{"id":"main","children":["$","$L6",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L7",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","section",null,{"className":"wrap","children":[["$","p",null,{"className":"eyebrow","children":"۴۰۴"}],["$","h1",null,{"children":"این صفحه پیدا نشد"}],["$","a",null,{"href":"/finsa-design/","className":"button","children":"بازگشت به خانه ↖"}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$L8",null,{}]]}]}]]}],"p":false,"v":null},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L11",null,{"children":"$L12"}],["$","$L14",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$e",null,{"name":"Next.Metadata","children":"$L15"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$16",[["$","link","0",{"rel":"stylesheet","href":"/finsa-design/_next/static/chunks/2kaw8ujpug1ka.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"tpsUVmPs7I6q1DOiQIoz9"}
+17:I[33565,["$2","$3","$4"],"SavedDesigns"]
+:HL["/finsa-design/images/hero.webp","image"]
+a:C
+c:[["$","section",null,{"className":"banner wrap","children":[["$","img",null,{"src":"/finsa-design/images/hero.webp","alt":"تصویر مفهومی معماری داخلی"}],["$","div",null,{"children":[["$","a",null,{"href":"/finsa-design/","children":"خانه"}],["$","p",null,{"className":"eyebrow","children":"فینسا دیزاین · دموی مفهومی"}],["$","h1",null,{"children":"طرح‌های ذخیره‌شده"}]]}]]}],["$","section",null,{"className":"wrap","children":[false,false,false,false,false,false,["$","$L17",null,{}],false,false,false,false,false]}]]
+12:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+18:I[27201,["$2"],"IconMark"]
+f:null
+15:[["$","title","0",{"children":"فینسا دیزاین | تجربهٔ معماری"}],["$","meta","1",{"name":"description","content":"دموی مفهومی معماری داخلی فینسا دیزاین"}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","meta","3",{"property":"og:title","content":"فینسا دیزاین | تجربهٔ معماری"}],["$","meta","4",{"property":"og:description","content":"دموی مفهومی معماری داخلی فینسا دیزاین"}],["$","meta","5",{"property":"og:image","content":"https://hamidrbi.github.io/finsa-design/images/v2-cover.webp"}],["$","meta","6",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","7",{"name":"twitter:title","content":"فینسا دیزاین | تجربهٔ معماری"}],["$","meta","8",{"name":"twitter:description","content":"دموی مفهومی معماری داخلی فینسا دیزاین"}],["$","meta","9",{"name":"twitter:image","content":"https://hamidrbi.github.io/finsa-design/images/v2-cover.webp"}],["$","link","10",{"rel":"icon","href":"/finsa-design/icon.svg?icon.3a6w642hs0uv3.svg","sizes":"any","type":"image/svg+xml"}],["$","$L18","11",{}]]
