@@ -25,7 +25,7 @@ const interactions=[
  ['طرح‌های ذخیره‌شده','ترکیب استودیو، چیدمان و تابلوی الهام را در همین مرورگر مدیریت کنید.','/saved','rest-4'],
 ]
 function Frame({id,alt}:{id:string;alt:string}){
- return <picture>{id.endsWith('-full')&&<source media="(max-width: 700px)" srcSet={image(id+'-mobile')}/>}<img width="720" height="500" loading="lazy" decoding="async" src={image(id)} alt={alt}/></picture>
+ return <picture>{id.endsWith('-full')&&<source media="(max-width: 700px)" srcSet={image(id+'-mobile')}/>}<img width="720" height="500" loading="lazy" decoding="async" fetchPriority="low" src={image(id)} alt={alt}/></picture>
 }
 export default function Home(){
  return <div className="v2-home"><HomeMotion/>
