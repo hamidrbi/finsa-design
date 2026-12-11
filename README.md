@@ -19,3 +19,6 @@ Node.js 24 و npm. ابتدا `npm ci` و سپس `npm run dev -- --port 3127`. �
 
 ## کنترل کیفیت
 `npm run typecheck`، `npm run lint` و پس از Build، `npm test` و `node scripts/check-export.mjs`. تست‌ها از Edge نصب‌شده و WebKit دانلودشده در Playwright استفاده می‌کنند. در صورت نیاز WebKit را با `npx playwright install webkit` نصب کنید. برای Lighthouse، پیش‌نمایش استاتیک را روی پورت ۳۱۲۸ اجرا کنید و سپس `node scripts/audit.mjs` را بزنید. اسکرین‌شات‌ها و گزارش‌ها در [qa/v2](qa/v2) ثبت می‌شوند.
+
+## نسخهٔ عمومی
+[FINSA V2 در GitHub Pages](https://hamidrbi.github.io/finsa-design/) از شاخهٔ `gh-pages` مخزن مستقل منتشر می‌شود. برای بررسی مسیرها و فایل‌های منتشرشده، پس از Build دارای پیشوند دستور `node scripts/check-public.mjs` را اجرا کنید. برای آزمون مرورگر و Lighthouse نسخهٔ عمومی، مقدار `FINSA_TEST_URL` را روی نشانی سایت بگذارید.

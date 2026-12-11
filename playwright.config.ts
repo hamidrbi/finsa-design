@@ -1,2 +1,3 @@
 import {defineConfig} from '@playwright/test'
-export default defineConfig({testDir:'./tests',timeout:90000,workers:1,use:{actionTimeout:10000,baseURL:process.env.FINSA_TEST_URL||'http://127.0.0.1:3127'},webServer:process.env.FINSA_TEST_URL?undefined:{command:'node scripts/serve.cjs',url:'http://127.0.0.1:3127',reuseExistingServer:true},projects:[{name:'chromium',use:{channel:'msedge'}},{name:'webkit',use:{browserName:'webkit'}}]})
+const proxy=process.env.FINSA_TEST_PROXY?{server:process.env.FINSA_TEST_PROXY}:undefined
+export default defineConfig({testDir:'./tests',timeout:90000,workers:1,use:{proxy,launchOptions:{proxy},actionTimeout:15000,baseURL:process.env.FINSA_TEST_URL||'http://127.0.0.1:3127'},webServer:process.env.FINSA_TEST_URL?undefined:{command:'node scripts/serve.cjs',url:'http://127.0.0.1:3127',reuseExistingServer:true},projects:[{name:'chromium',use:{channel:'msedge'}},{name:'webkit',use:{browserName:'webkit'}}]})

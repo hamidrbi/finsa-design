@@ -5,3 +5,6 @@ playwright-report/
 test-results/
 next-env.d.ts
 *.tsbuildinfo
+# Local public-site verification artifacts
+qa/public/*.png
+qa/public/*.json

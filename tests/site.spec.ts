@@ -1,5 +1,6 @@
 const prefix=process.env.FINSA_TEST_URL ? new URL(process.env.FINSA_TEST_URL).pathname.replace(/\/$/,'') : ''
 const at=(path:string)=>prefix+path
+const shots=process.env.FINSA_TEST_URL?'qa/public':'qa/v2'
 import {test,expect,devices} from '@playwright/test'
 import type {Page} from '@playwright/test'
 import AxeBuilder from '@axe-core/playwright'
@@ -12,7 +13,7 @@ async function fullScreenshot(page:Page,name:string){
   const visibleImages=[...document.querySelectorAll<HTMLImageElement>('main img')].filter(img=>img.getClientRects().length)
   await Promise.allSettled(visibleImages.map(img=>{img.loading='eager';return img.decode()}))
  })
- await page.screenshot({path:'qa/v2/'+name+'.png',fullPage:true,animations:'disabled'})
+ await page.screenshot({path:shots+'/'+name+'.png',fullPage:true,animations:'disabled'})
 }
 test('home, social links, route integrity, mobile Safari and reduced motion',async({page,request},testInfo)=>{
  const errors:string[]=[]
@@ -67,6 +68,7 @@ test('projects, comparison, estimates, planner, moodboard and quiz',async({page}
  await page.getByRole('button',{name:'آشپزخانه',exact:true}).click()
  await expect(page.locator('.projectgrid a')).toHaveCount(7)
  await page.locator('.projectgrid a').last().click()
+ await page.waitForLoadState('networkidle')
  await page.getByRole('button',{name:'بزرگ‌نمایی'}).click()
  await expect(page.getByRole('dialog',{name:'تراورتن سرخ'})).toBeVisible()
  await page.keyboard.press('Escape')
@@ -135,7 +137,7 @@ test('studio and panorama with WebGL and fallback, final screenshots',async({pag
   await page.keyboard.press('Escape')
   await expect(page.locator('.studio-frame')).not.toHaveClass(/expanded/)
   await page.locator('.canvas').scrollIntoViewIfNeeded()
-  await page.locator('.canvas').screenshot({path:'qa/v2/studio.png',animations:'disabled'})
+  await page.locator('.canvas').screenshot({path:shots+'/studio.png',animations:'disabled'})
  }
  await page.getByRole('button',{name:'ذخیرهٔ ترکیب'}).click()
  await expect(page.getByRole('status')).toContainText('ذخیره شد')
@@ -154,7 +156,7 @@ test('studio and panorama with WebGL and fallback, final screenshots',async({pag
   await page.getByRole('button',{name:'چرخش راست'}).click()
   await expect.poll(async()=>!(await canvas.screenshot()).equals(original)).toBe(true)
   await expect.poll(async()=>await canvas.evaluate(node=>node instanceof HTMLCanvasElement&&node.width>0)).toBe(true)
-  await page.locator('.tour-canvas').screenshot({path:'qa/v2/tour.png'})
+  await page.locator('.tour-canvas').screenshot({path:shots+'/tour.png'})
  }else await expect(page.getByText('نمای ثابت جایگزین برای دستگاه‌های بدون WebGL')).toBeVisible()
  if(edge){
   for(const [route,name] of [['/','home-desktop'],['/projects/kitchen-6/','project'],['/kitchen-estimate/','estimate'],['/before-after/','compare'],['/materials/','materials']]){
@@ -186,6 +188,6 @@ test('iPhone 13 mobile WebKit interaction and screenshots',async({browser},testI
   await page.getByRole('button',{name:'بستن'}).tap()
   await expect(page.getByRole('dialog')).not.toBeVisible()
   await page.locator('.heroimage').evaluate(node=>(node as HTMLImageElement).decode())
-  await page.screenshot({path:'qa/v2/iphone-13-webkit.png',animations:'disabled',scale:'css'})
+  await page.screenshot({path:shots+'/iphone-13-webkit.png',animations:'disabled',scale:'css'})
  }finally{await context.close()}
 })
