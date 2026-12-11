@@ -1,0 +1,17 @@
+import Link from 'next/link'
+import {ArrowDown,ArrowUpLeft} from 'lucide-react'
+import {image,journal} from './data'
+import {Compare,Gallery,ProjectList} from './tools'
+export default function Home(){return <>
+<section className="hero"><img className="heroimage" src={image('hero')} alt="کانسپت نشیمن معاصر با چوب گردو و سنگ طبیعی" fetchPriority="high"/><div className="gridlines"/><div className="heroContent"><span className="eyebrow" dir="ltr"><i/> THE ART OF LIVING</span><h1>فضا را دوباره<br/>تصور کنید<span>.</span></h1><p>جایی که معماری، زیبایی و زندگی به یکدیگر می‌رسند.</p><div className="actions"><Link className="button" href="/projects">کشف پروژه‌ها <ArrowUpLeft size={18}/></Link><Link className="outline" href="/studio">شروع طراحی فضای من</Link></div></div><div className="herofoot"><a href="#philosophy"><ArrowDown size={17}/> ادامهٔ روایت</a><span>فینسا دیزاین / دموی مفهومی</span><span dir="ltr">SHAHROUD, IRAN</span></div></section>
+<section className="wrap intro" id="philosophy"><div><p className="eyebrow">فلسفهٔ طراحی</p><h2>هنر زندگی در<br/>فضایی متفاوت</h2></div><p>از خط اول پلان تا لمس آخرین سطح، هر تصمیم به شیوهٔ زندگی در فضا شکل می‌دهد. در این گالری مفهومی، نور طبیعی، بافت سنگ و گرمای چوب نقطهٔ آغاز طراحی‌اند.</p></section>
+<section className="wrap"><div className="sectionhead"><div><p className="eyebrow">گالری مفهومی</p><h2>فضاهای منتخب</h2></div><Link href="/projects">همهٔ پروژه‌ها ↖</Link></div><ProjectList featured/></section>
+<section className="dark wrap"><h2>روایت تصویری فضا</h2><Gallery/></section>
+<section className="wrap intro"><h2>شیوهٔ طراحی</h2><p>کانسپت‌های پیشنهادی برای آشپزخانه، نشیمن، اتاق خواب و بازسازی. <Link href="/services">مشاهدهٔ خدمات پیشنهادی ↖</Link></p></section>
+<section className="wrap"><h2>قبل و بعد بازسازی</h2><Compare/><Link className="outline" href="/before-after">جزئیات بازسازی مفهومی ↖</Link></section>
+<section className="studiohero" style={{backgroundImage:'url('+image('stone')+')'}}><div><p className="eyebrow">استودیوی مفهومی</p><h2>آشپزخانه‌ات را بساز</h2><p>رنگ کابینت، سنگ کانتر و نور را در مدل سه‌بعدی امتحان کن.</p><Link className="button" href="/studio">ورود به استودیو ↖</Link></div></section>
+<section className="wrap worklinks"><h2>ابزارهای طراحی</h2>{[['materials','کتابخانهٔ متریال'],['planner','چیدمان اتاق'],['estimate','محاسبهٔ آزمایشی هزینه'],['style','شناخت سبک طراحی'],['materials/#mood','مودبرد متریال']].map(([id,title])=><Link key={id} href={'/'+id}>{title}<ArrowUpLeft/></Link>)}</section>
+<section className="wrap dark intro"><h2>از ایده تا اجرا</h2><ol><li>شناخت نیاز و برداشت ابعاد</li><li>طرح اولیه و انتخاب متریال</li><li>طراحی نهایی و برنامه‌ریزی اجرا</li></ol></section>
+<section className="wrap"><div className="sectionhead"><h2>مجلهٔ معماری</h2><Link href="/journal">مطالعهٔ مجله ↖</Link></div><div className="journal">{journal.map(([title,copy])=><article key={title}><h3>{title}</h3><p>{copy}</p></article>)}</div></section>
+<section className="wrap intro"><h2>پرسش‌های متداول</h2><div><details><summary>تصاویر چه فضاهایی را نشان می‌دهند؟</summary><p>تصاویر این دمو، طرح‌های مفهومی اختصاصی هستند.</p></details><details><summary>مبلغ برآورد چگونه محاسبه می‌شود؟</summary><p>با ضرایب آزمایشی و براساس گزینه‌هایی که انتخاب می‌کنید.</p></details></div></section>
+<section className="wrap dark finalcta"><h2>از فضای شما شروع می‌کنیم.</h2><Link className="button" href="/contact">مشاهدهٔ صفحه تماس ↖</Link></section></>}

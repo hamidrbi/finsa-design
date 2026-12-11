@@ -1,0 +1,4 @@
+import Link from 'next/link'
+export const metadata={title:'پرسش‌های متداول | فینسا دیزاین'}
+const questions=[['نمایش گالری بر چه اساسی است؟','تصاویر گالری، کانسپت‌های اختصاصی برای این پیش‌نمایش‌اند.'],['چطور می‌توانم مشاوره بگیرم؟','شماره‌ها و نشانی را در صفحه تماس ببینید. اطلاعات به بیو اینستاگرام منتسب شده‌اند.'],['برآورد عددی چگونه کار می‌کند؟','ابزار بر اساس ابعاد و گزینه‌های انتخابی از ضرایب آزمایشی استفاده می‌کند.'],['ترکیب متریال و چیدمان کجا ذخیره می‌شود؟','با انتخاب ذخیره، ترکیب در حافظهٔ همین مرورگر نگهداری می‌شود.']]
+export default function FAQ(){return <section className="wrap"><h1>پرسش‌های متداول</h1>{questions.map(([question,answer])=><details key={question}><summary>{question}</summary><p>{answer}</p></details>)}<Link className="outline" href="/contact">تماس با فینسا</Link></section>}
