@@ -1,3 +1,5 @@
+const prefix=process.env.FINSA_TEST_URL ? new URL(process.env.FINSA_TEST_URL).pathname.replace(/\/$/,'') : ''
+const at=(path:string)=>prefix+path
 import {test,expect,devices} from '@playwright/test'
 import type {Page} from '@playwright/test'
 import AxeBuilder from '@axe-core/playwright'
@@ -15,7 +17,7 @@ async function fullScreenshot(page:Page,name:string){
 test('home, social links, route integrity, mobile Safari and reduced motion',async({page,request},testInfo)=>{
  const errors:string[]=[]
  page.on('pageerror',error=>errors.push(error.message))
- await page.goto('/')
+ await page.goto(at('/'))
  await expect(page.locator('h1')).toContainText('فضا را دوباره')
  await expect(page.locator('.v2-home section')).toHaveCount(30)
  for(const width of [320,360,375,390,414,430,768,1024,1440,1920]){
@@ -31,8 +33,8 @@ test('home, social links, route integrity, mobile Safari and reduced motion',asy
  await page.keyboard.press('Escape')
  await expect(page.getByRole('dialog')).not.toBeVisible()
  const routes=['projects','services','studio','materials','estimate','journal','about','contact','planner','style','faq','privacy','before-after','tour','saved','kitchen-estimate',...projects.map(([id])=>'projects/'+id),...services.map((_,i)=>'services/'+(i+1)),...articles.map(a=>'journal/'+a.id)]
- for(const path of routes)expect((await request.get('/'+path+'/')).ok(),path).toBe(true)
- await page.goto('/contact/')
+ for(const path of routes)expect((await request.get(at('/'+path+'/'))).ok(),path).toBe(true)
+ await page.goto(at('/contact/'))
  await expect(page.locator('main a[href="'+instagram+'"]')).toBeVisible()
  await expect(page.locator('main a[href="tel:+989123733328"]')).toBeVisible()
  await expect(page.locator('main a[href="tel:+982332343327"]')).toBeVisible()
@@ -52,7 +54,7 @@ test('home, social links, route integrity, mobile Safari and reduced motion',asy
   expect(await page.evaluate(()=>navigator.clipboard.readText())).toContain('آشپزخانه با نور طبیعی')
  }
  await page.emulateMedia({reducedMotion:'reduce'})
- await page.goto('/')
+ await page.goto(at('/'))
  await expect(page.locator('.blueprint path').first()).toHaveCSS('animation-name','none')
  expect(errors).toEqual([])
  if(testInfo.project.name==='chromium'){
@@ -61,20 +63,20 @@ test('home, social links, route integrity, mobile Safari and reduced motion',asy
  }
 })
 test('projects, comparison, estimates, planner, moodboard and quiz',async({page})=>{
- await page.goto('/projects/')
+ await page.goto(at('/projects/'))
  await page.getByRole('button',{name:'آشپزخانه',exact:true}).click()
  await expect(page.locator('.projectgrid a')).toHaveCount(7)
  await page.locator('.projectgrid a').last().click()
  await page.getByRole('button',{name:'بزرگ‌نمایی'}).click()
  await expect(page.getByRole('dialog',{name:'تراورتن سرخ'})).toBeVisible()
  await page.keyboard.press('Escape')
- await page.goto('/before-after/')
+ await page.goto(at('/before-after/'))
  await expect(page.getByRole('combobox',{name:'فضای بازسازی‌شده'}).locator('option')).toHaveCount(9)
  await page.getByRole('combobox',{name:'فضای بازسازی‌شده'}).selectOption({label:'اتاق زیر نورگیر'})
  await expect(page.locator('.compare img').last()).toHaveAttribute('src',/after-3.webp/)
  await page.getByRole('slider').press('End')
  await expect(page.locator('.compare img').last()).toHaveAttribute('style',/inset\(0(?:px)? 0(?:px)? 0(?:px)? 0%\)/)
- await page.goto('/estimate/')
+ await page.goto(at('/estimate/'))
  const modes=page.locator('.filters').first()
  await modes.getByRole('button',{name:'کابینت',exact:true}).click()
  await expect(page.getByLabel('طول کابینت (متر)')).toBeVisible()
@@ -82,19 +84,19 @@ test('projects, comparison, estimates, planner, moodboard and quiz',async({page}
  const area=page.getByLabel('متراژ (متر مربع)')
  await area.press('Control+a');await area.press('0')
  await expect(page.getByText('عددی بین ۱ تا ۲۰۰۰ وارد کنید.')).toBeVisible()
- await page.goto('/kitchen-estimate/')
+ await page.goto(at('/kitchen-estimate/'))
  const total=page.getByRole('heading',{name:/تا/}).last()
  const before=await total.textContent()
  await page.getByRole('button',{name:'جزیره',exact:true}).click()
  await expect(total).not.toHaveText(before||'')
- await page.goto('/planner/')
+ await page.goto(at('/planner/'))
  await page.getByRole('button',{name:'افزودن مبل'}).click()
  await page.getByRole('button',{name:'چرخش'}).click()
  await page.getByRole('button',{name:'ذخیره',exact:true}).click()
  await page.reload()
  await page.getByRole('button',{name:'باز کردن',exact:true}).click()
  await expect(page.locator('.plan')).toContainText('مبل')
- await page.goto('/materials/')
+ await page.goto(at('/materials/'))
  await expect(page.locator('.material-shelf button')).toHaveCount(40)
  await page.getByRole('button',{name:'گردو چوب'}).click()
  await page.getByRole('combobox',{name:'افزودن تصویر به مودبرد'}).selectOption('living-1')
@@ -102,12 +104,12 @@ test('projects, comparison, estimates, planner, moodboard and quiz',async({page}
  await expect(page.locator('.mood-grid li').first()).toContainText('خانهٔ آفتاب')
  await page.getByRole('button',{name:'ذخیره',exact:true}).click()
  await expect(page.getByRole('status')).toContainText('ذخیره شد')
- await page.goto('/saved/')
+ await page.goto(at('/saved/'))
  await expect(page.getByText('ذخیره‌شده در این مرورگر')).toHaveCount(2)
- await page.goto('/style/')
+ await page.goto(at('/style/'))
  await page.getByRole('button',{name:'مشاهده سبک پیشنهادی'}).click()
  await expect(page.getByRole('status')).toContainText('مینیمال')
- await page.goto('/journal/')
+ await page.goto(at('/journal/'))
  await expect(page.locator('.journal-article')).toHaveCount(12)
 })
 test('studio and panorama with WebGL and fallback, final screenshots',async({page},testInfo)=>{
@@ -119,7 +121,7 @@ test('studio and panorama with WebGL and fallback, final screenshots',async({pag
   }})
  })
  await page.setViewportSize({width:1440,height:950})
- await page.goto('/studio/')
+ await page.goto(at('/studio/'))
  await expect(page.locator('.canvas img')).toBeVisible()
  await page.getByRole('button',{name:'بارگذاری مدل سه‌بعدی'}).click()
  if(edge)await expect(page.locator('.canvas canvas')).toBeVisible({timeout:18000})
@@ -140,12 +142,12 @@ test('studio and panorama with WebGL and fallback, final screenshots',async({pag
  await page.getByRole('button',{name:'بازنشانی'}).click()
  await page.getByRole('button',{name:'بازیابی'}).click()
  await expect(page.getByRole('combobox',{name:'طرح درِ کابینت'})).toHaveValue('fluted')
- await page.goto('/tour/')
+ await page.goto(at('/tour/'))
  await page.getByRole('button',{name:'ورود به تور ۳۶۰ درجه'}).click()
  if(edge){
   const canvas=page.locator('.tour-canvas canvas')
   await expect(canvas).toBeVisible({timeout:18000})
-  const response=await page.request.get('/images/panorama.webp')
+  const response=await page.request.get(at('/images/panorama.webp'))
   expect(response.ok()).toBe(true)
   await canvas.scrollIntoViewIfNeeded()
   const original=await canvas.screenshot()
@@ -156,11 +158,11 @@ test('studio and panorama with WebGL and fallback, final screenshots',async({pag
  }else await expect(page.getByText('نمای ثابت جایگزین برای دستگاه‌های بدون WebGL')).toBeVisible()
  if(edge){
   for(const [route,name] of [['/','home-desktop'],['/projects/kitchen-6/','project'],['/kitchen-estimate/','estimate'],['/before-after/','compare'],['/materials/','materials']]){
-   await page.goto(route)
+   await page.goto(at(route))
    await fullScreenshot(page,name)
   }
   await page.setViewportSize({width:390,height:844})
-  await page.goto('/')
+  await page.goto(at('/'))
   const current=await page.locator('.heroimage').evaluate(node=>(node as HTMLImageElement).currentSrc)
   expect(current).toContain('v2-cover-mobile.webp')
   await fullScreenshot(page,'home-mobile')
@@ -169,10 +171,10 @@ test('studio and panorama with WebGL and fallback, final screenshots',async({pag
 
 test('iPhone 13 mobile WebKit interaction and screenshots',async({browser},testInfo)=>{
  test.skip(testInfo.project.name!=='webkit','Use the Safari rendering engine for this case')
- const context=await browser.newContext({...devices['iPhone 13'],baseURL:'http://127.0.0.1:3127',reducedMotion:'reduce'})
+ const context=await browser.newContext({...devices['iPhone 13'],baseURL:process.env.FINSA_TEST_URL||'http://127.0.0.1:3127',reducedMotion:'reduce'})
  try{
   const page=await context.newPage()
-  await page.goto('/')
+  await page.goto(at('/'))
   const sizes=await page.evaluate(()=>({viewport:innerWidth,document:document.documentElement.scrollWidth}))
   expect(sizes).toEqual({viewport:390,document:390})
   await expect(page.locator('.heroimage')).toBeVisible()
