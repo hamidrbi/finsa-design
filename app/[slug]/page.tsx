@@ -1,4 +1,4 @@
-import Link from 'next/link'
+import Link from '../link'
 import {notFound} from 'next/navigation'
 import {nav,image,journal,services,profile} from '../data'
 import {Social} from '../shell'

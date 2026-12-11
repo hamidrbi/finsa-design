@@ -1,4 +1,4 @@
-import Link from 'next/link'
+import Link from './link'
 import {ArrowDown,ArrowUpLeft} from 'lucide-react'
 import {image,journal} from './data'
 import {Compare,Gallery,ProjectList} from './tools'

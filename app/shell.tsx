@@ -1,5 +1,5 @@
 'use client'
-import Link from 'next/link'
+import Link from './link'
 import {Camera,Menu,X,ArrowUpLeft} from 'lucide-react'
 import {useRef,useState} from 'react'
 import {instagram,nav,image,projects} from './data'

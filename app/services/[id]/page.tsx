@@ -1,4 +1,4 @@
-import Link from 'next/link'
+import Link from '../../link'
 import {notFound} from 'next/navigation'
 import {services,image} from '../../data'
 export function generateStaticParams(){return services.map((_,i)=>({id:String(i+1)}))}

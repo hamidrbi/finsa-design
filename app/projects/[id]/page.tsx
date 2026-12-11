@@ -1,4 +1,4 @@
-import Link from 'next/link'
+import Link from '../../link'
 import {notFound} from 'next/navigation'
 import {projects,image} from '../../data'
 import {Compare,Gallery} from '../../tools'

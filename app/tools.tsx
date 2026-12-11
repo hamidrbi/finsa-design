@@ -1,5 +1,5 @@
 'use client'
-import Link from 'next/link'
+import Link from './link'
 import {useRef,useState} from 'react'
 import {image,projects,materials} from './data'
 export function ProjectList({featured=false}:{featured?:boolean}){
